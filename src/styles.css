@@ -1,0 +1,92 @@
+* {
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #000;
+    color: #fff;
+}
+
+h1, h2, h3, h4, h5, h6, .font-display {
+    font-family: "Montserrat", sans-serif;
+}
+
+.gold-gradient {
+    background: linear-gradient(135deg, #d4af37 0%, #f4e5b5 50%, #d4af37 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.gold-bg {
+    background: linear-gradient(135deg, #d4af37 0%, #b8941d 100%);
+}
+
+.hero-pattern {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.82)), url("/image2.jpeg");
+    background-size: cover;
+    background-position: center;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.05);
+}
+
+.product-image {
+    transition: transform 0.5s ease;
+}
+
+.hover-lift {
+    transition: all 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.filter-btn.active,
+.size-btn.active,
+.size-btn:hover {
+    background: linear-gradient(135deg, #d4af37 0%, #b8941d 100%);
+    border-color: transparent;
+    color: #000;
+}
+
+.cart-badge {
+    animation: pulse 2s infinite;
+}
+
+.input-field {
+    background: transparent;
+    border: 1px solid #27272a;
+    transition: all 0.3s ease;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #d4af37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.12);
+}
+
+.nav-link {
+    color: #a1a1aa;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.mobile-link:hover {
+    color: #eab308;
+}
+
+.mobile-link {
+    display: block;
+    padding: 0.5rem 0.75rem;
+    color: #a1a1aa;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
