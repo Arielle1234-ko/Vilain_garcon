@@ -1,7 +1,7 @@
 export const products = [
     {
         id: 1,
-        name: "Shadow Runner",
+        name: "Tee shirt 1",
         category: "Tee-Shirt",
         categoryLabel: "Tee-Shirt",
         price: 149,
@@ -14,11 +14,11 @@ export const products = [
     },
     {
         id: 2,
-        name: "Noir Essential Hoodie",
+        name: "PULL 1",
         category: "Pulls",
         categoryLabel: "Pulls",
         price: 89,
-        badge: "Best seller",
+        badge: "nouveau",
         featured: true,
         bestseller: true,
         description: "Hoodie oversize en molleton dense, finitions propres et coupe street contemporaine.",
